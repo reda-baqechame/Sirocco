@@ -1,0 +1,25 @@
+<section class="ingredient-transparency">
+  <div class="page-width ingredient-transparency__inner">
+    <p class="microcopy">Ingredient transparency</p>
+    <h2>{{ section.settings.heading }}</h2>
+    <div class="ingredient-card">
+      <span>Ingredient</span>
+      <strong>{{ section.settings.ingredient }}</strong>
+    </div>
+    {% if section.settings.text != blank %}
+      <p>{{ section.settings.text }}</p>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ingredient Transparency",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "One ingredient. Multiple rituals." },
+    { "type": "text", "id": "ingredient", "label": "Ingredient", "default": "Argania Spinosa Kernel Oil" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "No fragrance story to decode. No filler ingredient list. Just a single botanical oil selected for daily face, hair, nail, and beard care." }
+  ],
+  "presets": [{ "name": "Ingredient Transparency" }]
+}
+{% endschema %}

@@ -1,0 +1,45 @@
+{
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "settings": {
+        "text": "Sourced from Morocco. Bottled with care in Canada."
+      }
+    },
+    "header": {
+      "type": "site-header",
+      "settings": {
+        "logo_text": "SIROCCO SKIN"
+      }
+    },
+    "main": {
+      "type": "main-product-premium",
+      "settings": {
+        "short_description": "Cold-pressed Moroccan argan oil for skin, hair, nails, and beard care.",
+        "upsell_heading": "Complete the Ritual",
+        "upsell_text": "Pair your bottle with the Moroccan Argan Ritual Box for guidance, provenance notes, and a complete care experience."
+      }
+    },
+    "rituals": {
+      "type": "four-rituals",
+      "settings": {
+        "section_heading": "How to use",
+        "section_subheading": "A small amount is enough for a complete daily ritual."
+      }
+    },
+    "origin": {
+      "type": "origin-story",
+      "settings": {
+        "heading": "Sourced from Morocco. Bottled with care in Canada.",
+        "text": "A single-ingredient oil with clear provenance, created for simple daily care."
+      }
+    },
+    "faq": {
+      "type": "faq-section",
+      "settings": {
+        "heading": "Product FAQ"
+      }
+    }
+  },
+  "order": ["announcement", "header", "main", "rituals", "origin", "faq"]
+}

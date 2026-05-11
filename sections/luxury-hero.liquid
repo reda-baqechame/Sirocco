@@ -1,0 +1,45 @@
+<section class="luxury-hero">
+  <div class="page-width luxury-hero__grid">
+    <div class="luxury-hero__copy">
+      {% if section.settings.hero_eyebrow != blank %}
+        <p class="microcopy">{{ section.settings.hero_eyebrow }}</p>
+      {% endif %}
+      <h1>{{ section.settings.hero_heading }}</h1>
+      <p>{{ section.settings.hero_subheading }}</p>
+      <div class="button-row">
+        {% if section.settings.primary_button_text != blank %}
+          <a class="button button--primary" href="{{ section.settings.primary_button_link }}">{{ section.settings.primary_button_text }}</a>
+        {% endif %}
+        {% if section.settings.secondary_button_text != blank %}
+          <a class="button button--secondary" href="{{ section.settings.secondary_button_link }}">{{ section.settings.secondary_button_text }}</a>
+        {% endif %}
+      </div>
+    </div>
+    <div class="luxury-hero__media">
+      {% render 'media-slot',
+        image: section.settings.hero_image,
+        alt: 'SIROCCO SKIN Pure Argan Oil editorial product image',
+        ratio: 'hero',
+        sizes: '(min-width: 900px) 50vw, 100vw',
+        loading: 'eager'
+      %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Luxury Hero Section",
+  "settings": [
+    { "type": "image_picker", "id": "hero_image", "label": "Hero image" },
+    { "type": "text", "id": "hero_eyebrow", "label": "Hero eyebrow" },
+    { "type": "text", "id": "hero_heading", "label": "Hero heading", "default": "One pure oil. Four daily rituals." },
+    { "type": "textarea", "id": "hero_subheading", "label": "Hero subheading", "default": "Cold-pressed Moroccan argan oil for skin, hair, nails, and beard care." },
+    { "type": "text", "id": "primary_button_text", "label": "Primary button text", "default": "Shop Pure Argan Oil" },
+    { "type": "url", "id": "primary_button_link", "label": "Primary button link" },
+    { "type": "text", "id": "secondary_button_text", "label": "Secondary button text", "default": "Discover the Ritual" },
+    { "type": "url", "id": "secondary_button_link", "label": "Secondary button link" }
+  ],
+  "presets": [{ "name": "Luxury Hero Section" }]
+}
+{% endschema %}

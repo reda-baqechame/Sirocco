@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "header": { "type": "site-header", "settings": { "logo_text": "SIROCCO SKIN" } },
+    "main": {
+      "type": "ritual-box",
+      "settings": {
+        "heading": "The Moroccan Argan Ritual Box",
+        "text": "A premium gifting and self-care offer built around Pure Argan Oil, ritual guidance, provenance notes, and a quality card.",
+        "button_text": "Shop the Ritual Box",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "ingredients": {
+      "type": "ingredient-transparency",
+      "settings": {
+        "heading": "A complete ritual, one pure oil.",
+        "ingredient": "Argania Spinosa Kernel Oil"
+      }
+    },
+    "faq": { "type": "faq-section", "settings": { "heading": "Ritual Box FAQ" } }
+  },
+  "order": ["header", "main", "ingredients", "faq"]
+}

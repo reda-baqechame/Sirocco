@@ -1,0 +1,35 @@
+<section class="ritual-box">
+  <div class="page-width ritual-box__grid">
+    <div class="ritual-box__copy">
+      <p class="microcopy">Premium offer</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      {% if section.settings.button_text != blank %}
+        <a class="button button--primary" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a>
+      {% endif %}
+    </div>
+    <div>
+      {% render 'media-slot',
+        image: section.settings.ritual_box_image,
+        alt: 'The Moroccan Argan Ritual Box',
+        ratio: 'landscape',
+        sizes: '(min-width: 900px) 48vw, 100vw',
+        loading: 'lazy'
+      %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ritual Box Section",
+  "settings": [
+    { "type": "image_picker", "id": "ritual_box_image", "label": "Ritual box image" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "The Moroccan Argan Ritual Box" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "A complete care experience with Pure Argan Oil, ritual guidance, provenance notes, and a quality card." },
+    { "type": "text", "id": "button_text", "label": "Button text", "default": "Explore the Ritual Box" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Ritual Box Section" }]
+}
+{% endschema %}

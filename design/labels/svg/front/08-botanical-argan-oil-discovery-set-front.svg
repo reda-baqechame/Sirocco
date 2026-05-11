@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3.25in" height="2.25in" viewBox="0 0 325 225">
+  <title>SIROCCO SKIN Botanical / Argan Oil Discovery Set front label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#9B7D55"/>
+  <rect x="12.5" y="12.5" width="300" height="200" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="284" height="184" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="270" height="170" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="300" height="12" fill="#9B7D55"/>
+      <text x="162.5" y="42.5" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="2.6"><tspan x="162.5" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="162.5" y="65.5" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#9B7D55" text-anchor="middle" letter-spacing="1.1"><tspan x="162.5" dy="0">MINI RITUAL SET</tspan></text>
+      <g transform="translate(136.5 70.5)" fill="none" stroke="#9B7D55" stroke-width="1.2">
+      <rect x="0" y="8" width="12" height="36" rx="5"/>
+      <rect x="20" y="0" width="12" height="44" rx="5"/>
+      <rect x="40" y="8" width="12" height="36" rx="5"/>
+    </g>
+      <text x="162.5" y="120.5" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="400" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="162.5" dy="0">Botanical Oil Discovery</tspan><tspan x="162.5" dy="18.900000000000002">Set</tspan></text>
+      <line x1="78.5" x2="246.5" y1="156.5" y2="156.5" stroke="#A37A28" stroke-width="0.8"/>
+      <text x="162.5" y="168.5" font-family="Montserrat, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#4B4037" text-anchor="middle" letter-spacing="0.9"><tspan x="162.5" dy="0">FACE · HAIR · BODY MINIS</tspan></text>
+      <text x="162.5" y="186.5" font-family="Montserrat, Arial, sans-serif" font-size="7.2" font-weight="400" fill="#6D6256" text-anchor="middle" letter-spacing="0"><tspan x="162.5" dy="0">A giftable way to discover SIROCCO oils</tspan></text>
+      <text x="162.5" y="194.5" font-family="Montserrat, Arial, sans-serif" font-size="7.5" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="162.5" dy="0">3 x 10 ml / 3 x 0.34 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="300" height="200" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="275" height="175" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

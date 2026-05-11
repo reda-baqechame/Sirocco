@@ -1,0 +1,46 @@
+<section class="product-feature">
+  <div class="page-width product-feature__grid">
+    <div>
+      {% render 'media-slot',
+        image: section.settings.product_image,
+        alt: 'Pure Argan Oil 30 mL bottle',
+        ratio: 'portrait',
+        sizes: '(min-width: 900px) 42vw, 100vw',
+        loading: 'lazy'
+      %}
+    </div>
+    <div class="product-feature__copy">
+      <p class="microcopy">Pure daily care</p>
+      <h2>{{ section.settings.product_title }}</h2>
+      <p>{{ section.settings.product_description }}</p>
+      {% if section.settings.trust_badges != blank %}
+        <ul class="check-list">
+          {% assign badges = section.settings.trust_badges | newline_to_br | split: '<br />' %}
+          {% for badge in badges %}
+            {% if badge != blank %}
+              <li>{{ badge | strip }}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% if section.settings.button_text != blank %}
+        <a class="button button--primary" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product Feature Section",
+  "settings": [
+    { "type": "image_picker", "id": "product_image", "label": "Product image" },
+    { "type": "text", "id": "product_title", "label": "Product title", "default": "Pure Argan Oil - 30 mL" },
+    { "type": "textarea", "id": "product_description", "label": "Product description", "default": "A cold-pressed, multipurpose beauty oil sourced from Morocco and bottled with care in Canada." },
+    { "type": "textarea", "id": "trust_badges", "label": "Trust badges", "default": "100% pure argan oil\nCold-pressed\nMultipurpose daily care\nSourced from Morocco\nBottled in Canada" },
+    { "type": "text", "id": "button_text", "label": "Button text", "default": "Shop Now" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Product Feature Section" }]
+}
+{% endschema %}

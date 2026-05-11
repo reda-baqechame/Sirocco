@@ -1,0 +1,134 @@
+{% liquid
+  assign current_variant = product.selected_or_first_available_variant
+  assign featured_media = product.selected_or_first_available_variant.featured_media | default: product.featured_media
+%}
+
+<section class="main-product">
+  <div class="page-width main-product__grid">
+    <div class="main-product__media">
+      {% if product.media.size > 0 %}
+        <div class="product-media-list">
+          {% for media in product.media %}
+            {% assign media_alt = media.alt | default: product.title %}
+            <div class="product-media-list__item">
+              {{ media | image_url: width: 1600 | image_tag: loading: 'lazy', widths: '400, 700, 1000, 1300, 1600', sizes: '(min-width: 900px) 50vw, 100vw', alt: media_alt }}
+            </div>
+          {% endfor %}
+        </div>
+      {% elsif featured_media != blank %}
+        {{ featured_media | image_url: width: 1600 | image_tag: loading: 'eager', widths: '400, 700, 1000, 1300, 1600', sizes: '(min-width: 900px) 50vw, 100vw', alt: product.title }}
+      {% else %}
+        {% render 'media-slot', image: section.settings.lifestyle_image_1, alt: product.title, ratio: 'product-main', sizes: '(min-width: 900px) 50vw, 100vw', loading: 'eager' %}
+      {% endif %}
+
+      <div class="main-product__lifestyle-grid">
+        {% render 'media-slot', image: section.settings.lifestyle_image_1, alt: 'SIROCCO SKIN lifestyle image 1', ratio: 'gallery', sizes: '25vw', loading: 'lazy' %}
+        {% render 'media-slot', image: section.settings.lifestyle_image_2, alt: 'SIROCCO SKIN lifestyle image 2', ratio: 'gallery', sizes: '25vw', loading: 'lazy' %}
+        {% render 'media-slot', image: section.settings.lifestyle_image_3, alt: 'SIROCCO SKIN lifestyle image 3', ratio: 'gallery', sizes: '25vw', loading: 'lazy' %}
+      </div>
+    </div>
+
+    <div class="main-product__info">
+      <p class="microcopy">Pure Argan Oil</p>
+      <h1>{{ product.title | default: 'Pure Argan Oil - 30 mL' }}</h1>
+      <p class="main-product__description">{{ section.settings.short_description }}</p>
+
+      <ul class="check-list">
+        <li>100% pure argan oil</li>
+        <li>Cold-pressed</li>
+        <li>Multipurpose daily care</li>
+        <li>Sourced from Morocco</li>
+        <li>Bottled in Canada</li>
+      </ul>
+
+      <div class="main-product__price">
+        {% if product != blank %}
+          {{ current_variant.price | money }}
+        {% else %}
+          Price shown after product setup
+        {% endif %}
+      </div>
+
+      {% form 'product', product, class: 'product-form' %}
+        {% if product.has_only_default_variant == false %}
+          <label for="Variant-{{ section.id }}">Choose option</label>
+          <select id="Variant-{{ section.id }}" name="id">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}" {% if variant == current_variant %}selected{% endif %}>
+                {{ variant.title }} - {{ variant.price | money }}
+              </option>
+            {% endfor %}
+          </select>
+        {% else %}
+          <input type="hidden" name="id" value="{{ current_variant.id }}">
+        {% endif %}
+        <button
+          class="button button--primary product-form__submit"
+          type="submit"
+          {% unless current_variant.available %}disabled{% endunless %}
+        >
+          {% if current_variant.available %}Add to cart{% else %}Sold out{% endif %}
+        </button>
+      {% endform %}
+
+      <div class="main-product__panel">
+        <h2>Ingredient transparency</h2>
+        <p><strong>Argania Spinosa Kernel Oil</strong></p>
+      </div>
+
+      <div class="main-product__panel main-product__panel--accent">
+        <h2>{{ section.settings.upsell_heading }}</h2>
+        <p>{{ section.settings.upsell_text }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sticky-atc">
+    <span>{{ product.title | default: 'Pure Argan Oil - 30 mL' }}</span>
+    <button class="button button--primary" data-sticky-atc>Add to cart</button>
+  </div>
+</section>
+
+{% if product != blank %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": {{ product.title | json }},
+      "brand": {
+        "@type": "Brand",
+        "name": "SIROCCO SKIN"
+      },
+      "description": {{ section.settings.short_description | json }},
+      "image": [
+        {% for image in product.images %}
+          {{ image | image_url: width: 1200 | prepend: 'https:' | json }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
+      "sku": {{ current_variant.sku | default: 'SIROCCO-ARGAN-30ML' | json }},
+      "offers": {
+        "@type": "Offer",
+        "url": {{ shop.url | append: product.url | json }},
+        "priceCurrency": {{ cart.currency.iso_code | json }},
+        "price": {{ current_variant.price | divided_by: 100.0 | json }},
+        "availability": "https://schema.org/{% if current_variant.available %}InStock{% else %}OutOfStock{% endif %}",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    }
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Premium Product",
+  "settings": [
+    { "type": "textarea", "id": "short_description", "label": "Short description", "default": "Cold-pressed Moroccan argan oil for skin, hair, nails, and beard care." },
+    { "type": "image_picker", "id": "lifestyle_image_1", "label": "Lifestyle backup image 1" },
+    { "type": "image_picker", "id": "lifestyle_image_2", "label": "Lifestyle backup image 2" },
+    { "type": "image_picker", "id": "lifestyle_image_3", "label": "Lifestyle backup image 3" },
+    { "type": "text", "id": "upsell_heading", "label": "Upsell heading", "default": "Complete the Ritual" },
+    { "type": "textarea", "id": "upsell_text", "label": "Upsell text", "default": "Pair your bottle with the Moroccan Argan Ritual Box for guidance, provenance notes, and a complete care experience." }
+  ],
+  "presets": [{ "name": "Premium Product" }]
+}
+{% endschema %}

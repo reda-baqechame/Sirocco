@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3.25in" height="2.25in" viewBox="0 0 325 225">
+  <title>SIROCCO SKIN Botanical / Argan Oil Discovery Set back label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#9B7D55"/>
+  <rect x="12.5" y="12.5" width="300" height="200" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="284" height="184" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="270" height="170" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="300" height="12" fill="#9B7D55"/>
+      <text x="162.5" y="34.5" font-family="Montserrat, Arial, sans-serif" font-size="9" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="2"><tspan x="162.5" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="34.5" y="44.5" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#9B7D55" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">DIRECTIONS</tspan></text>
+<text x="34.5" y="53.9208" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Use each mini according to its</tspan><tspan x="34.5" dy="8.192">individual label. Start with a small</tspan><tspan x="34.5" dy="8.192">amount.</tspan></text>
+<text x="34.5" y="86.6888" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#9B7D55" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">INGREDIENTS</tspan></text>
+<text x="34.5" y="96.1096" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Includes three minis. See individual</tspan><tspan x="34.5" dy="8.192">labels or insert card for full</tspan><tspan x="34.5" dy="8.192">ingredient lists.</tspan></text>
+<text x="34.5" y="128.8776" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#9B7D55" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">WARNINGS</tspan></text>
+<text x="34.5" y="138.29840000000002" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">External use only. Patch test before</tspan><tspan x="34.5" dy="8.192">use. Avoid contact with eyes.</tspan><tspan x="34.5" dy="8.192">Discontinue use if irritation occurs.</tspan><tspan x="34.5" dy="8.192">Keep out of reach of children. Patch</tspan><tspan x="34.5" dy="8.192">test each formula before use.</tspan></text>
+      <text x="34.5" y="184.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#17130F" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Batch: SS-YYMMDD-DISCOVERY-01</tspan></text>
+      <text x="34.5" y="195.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="400" fill="#6D6256" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">3 x 10 ml / 3 x 0.34 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="300" height="200" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="275" height="175" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

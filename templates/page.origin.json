@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "header": { "type": "site-header", "settings": { "logo_text": "SIROCCO SKIN" } },
+    "origin": {
+      "type": "origin-story",
+      "settings": {
+        "heading": "Sourced from Morocco. Bottled in Canada.",
+        "text": "Our approach is quiet, transparent, and ritual-led: one ingredient, a refined bottle, and care instructions designed for daily use."
+      }
+    },
+    "trust": {
+      "type": "trust-strip",
+      "settings": {
+        "item_1": "Moroccan Origin",
+        "item_2": "Cold-Pressed",
+        "item_3": "One Ingredient",
+        "item_4": "Bottled in Canada"
+      }
+    }
+  },
+  "order": ["header", "origin", "trust"]
+}

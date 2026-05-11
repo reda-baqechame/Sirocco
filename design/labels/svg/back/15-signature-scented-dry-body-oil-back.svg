@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.5in" height="3.25in" viewBox="0 0 250 325">
+  <title>SIROCCO SKIN Signature Scented Dry Body Oil back label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#B88462"/>
+  <rect x="12.5" y="12.5" width="225" height="300" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="209" height="284" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="195" height="270" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="225" height="12" fill="#B88462"/>
+      <text x="125" y="34.5" font-family="Montserrat, Arial, sans-serif" font-size="9" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="2"><tspan x="125" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="34.5" y="44.5" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B88462" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">DIRECTIONS</tspan></text>
+<text x="34.5" y="53.9208" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Massage into clean body skin after</tspan><tspan x="34.5" dy="8.192">showering. Use sparingly.</tspan></text>
+<text x="34.5" y="78.49680000000001" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B88462" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">INGREDIENTS</tspan></text>
+<text x="34.5" y="87.91760000000001" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Caprylic/Capric Triglyceride, Argania</tspan><tspan x="34.5" dy="8.192">Spinosa Kernel Oil, Simmondsia</tspan><tspan x="34.5" dy="8.192">Chinensis (Jojoba) Seed Oil, Parfum,</tspan><tspan x="34.5" dy="8.192">Tocopherol.</tspan></text>
+<text x="34.5" y="128.8776" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B88462" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">WARNINGS</tspan></text>
+<text x="34.5" y="138.29840000000002" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">External use only. Patch test before</tspan><tspan x="34.5" dy="8.192">use. Avoid contact with eyes.</tspan><tspan x="34.5" dy="8.192">Discontinue use if irritation occurs.</tspan><tspan x="34.5" dy="8.192">Keep out of reach of children. Contains</tspan><tspan x="34.5" dy="8.192">fragrance. Avoid face and eye area.</tspan></text>
+      <text x="34.5" y="284.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#17130F" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Batch: SS-YYMMDD-SCENTBODY-01</tspan></text>
+      <text x="34.5" y="295.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="400" fill="#6D6256" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">60 ml / 2 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="225" height="300" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="200" height="275" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

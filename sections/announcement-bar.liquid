@@ -1,0 +1,20 @@
+{% if section.settings.text != blank %}
+  <div class="announcement-bar">
+    <p>{{ section.settings.text }}</p>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Announcement bar",
+  "settings": [
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Text",
+      "default": "Sourced from Morocco. Bottled with care in Canada."
+    }
+  ],
+  "presets": [{ "name": "Announcement bar" }]
+}
+{% endschema %}

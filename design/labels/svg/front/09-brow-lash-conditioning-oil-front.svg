@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1.5in" height="2in" viewBox="0 0 150 200">
+  <title>SIROCCO SKIN Brow and Lash Conditioning Oil front label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#C789A3"/>
+  <rect x="12.5" y="12.5" width="125" height="175" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="109" height="159" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="95" height="145" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="125" height="12" fill="#C789A3"/>
+      <text x="75" y="42.5" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="1.7"><tspan x="75" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="75" y="60.5" font-family="Montserrat, Arial, sans-serif" font-size="4.8" font-weight="700" fill="#C789A3" text-anchor="middle" letter-spacing="0.6"><tspan x="75" dy="0">BROW GROOMING RITUAL</tspan></text>
+      <g transform="translate(55 60.5)" fill="none" stroke="#C789A3" stroke-width="1.3" stroke-linecap="round">
+      <path d="M0 25 C18 3 42 0 62 15"/>
+      <path d="M7 29 C24 15 43 13 57 20" opacity="0.45"/>
+    </g>
+      <text x="75" y="105.25" font-family="Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="400" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">Brow + Lash</tspan><tspan x="75" dy="9.66">Conditioning</tspan><tspan x="75" dy="9.66">Oil</tspan></text>
+      <line x1="40" x2="110" y1="138.5" y2="138.5" stroke="#A37A28" stroke-width="0.8"/>
+      <text x="75" y="149" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#4B4037" text-anchor="middle" letter-spacing="0.5"><tspan x="75" dy="0">CASTOR · JOJOBA · ARGAN</tspan></text>
+      <text x="75" y="164.75" font-family="Montserrat, Arial, sans-serif" font-size="5.6" font-weight="400" fill="#6D6256" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">For glossy-looking brows</tspan><tspan x="75" dy="7">and lashes</tspan></text>
+      <text x="75" y="175.5" font-family="Montserrat, Arial, sans-serif" font-size="5.5" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">10 ml / 0.34 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="125" height="175" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="100" height="150" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+{% liquid
+  assign slot_image = image
+  assign slot_alt = alt | default: slot_image.alt | default: 'SIROCCO SKIN visual'
+  assign slot_ratio = ratio | default: 'portrait'
+  assign slot_class = class | default: ''
+%}
+
+<div class="media-slot media-slot--{{ slot_ratio }} {{ slot_class }}">
+  {% if slot_image != blank %}
+    {{
+      slot_image
+      | image_url: width: 1800
+      | image_tag:
+        loading: loading,
+        widths: '360, 540, 720, 900, 1200, 1500, 1800',
+        sizes: sizes,
+        alt: slot_alt,
+        class: 'media-slot__image'
+    }}
+  {% else %}
+    <div class="media-slot__placeholder" aria-label="{{ slot_alt | escape }}">
+      <span>Upload image</span>
+    </div>
+  {% endif %}
+</div>

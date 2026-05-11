@@ -1,0 +1,31 @@
+<section class="faq-section">
+  <div class="page-width faq-section__grid">
+    <div>
+      <p class="microcopy">FAQ</p>
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+    <div class="faq-list">
+      {% assign questions = 'What is it used for?|Pure Argan Oil can be used for simple daily care on skin, hair ends, nails, cuticles, and beard.|How many drops should I use?|Start with 1-3 drops. Add more only if your ritual needs it.|Can I use it on hair?|Yes. Apply a few drops to hair ends for softness and natural shine.|Can I use it on beard?|Yes. Warm 2-3 drops between palms and apply to the beard and skin underneath.|Can I use it on nails?|Yes. Massage one drop into nails and cuticles, especially before bed.|Is it cold-pressed?|The product is positioned as cold-pressed Moroccan argan oil. Keep the product listing aligned with your supplier documentation.|Where is it sourced from?|The brand story is sourced from Morocco and bottled with care in Canada.' | split: '|' %}
+      {% for item in questions %}
+        {% assign mod = forloop.index0 | modulo: 2 %}
+        {% if mod == 0 %}
+          <details {% if forloop.first %}open{% endif %}>
+            <summary>{{ item }}</summary>
+        {% else %}
+            <p>{{ item }}</p>
+          </details>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "FAQ",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Questions before your first ritual" }
+  ],
+  "presets": [{ "name": "FAQ" }]
+}
+{% endschema %}

@@ -1,0 +1,37 @@
+<section class="vote-next-ritual">
+  <div class="page-width vote-next-ritual__inner">
+    <div>
+      <p class="microcopy">Next ritual</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+    </div>
+    <form class="vote-form">
+      {% for i in (1..4) %}
+        {% liquid
+          assign key = 'option_' | append: i
+          assign option = section.settings[key]
+        %}
+        <label>
+          <input type="radio" name="next-ritual" value="{{ option | escape }}">
+          <span>{{ option }}</span>
+        </label>
+      {% endfor %}
+      <button class="button button--secondary" type="submit">Vote</button>
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Vote for Next Ritual",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Vote for Our Next Ritual" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Help shape the next SIROCCO SKIN release." },
+    { "type": "text", "id": "option_1", "label": "Option 1", "default": "Jojoba Oil" },
+    { "type": "text", "id": "option_2", "label": "Option 2", "default": "Rosehip Oil" },
+    { "type": "text", "id": "option_3", "label": "Option 3", "default": "Prickly Pear Seed Oil" },
+    { "type": "text", "id": "option_4", "label": "Option 4", "default": "Black Seed Oil" }
+  ],
+  "presets": [{ "name": "Vote for Next Ritual" }]
+}
+{% endschema %}

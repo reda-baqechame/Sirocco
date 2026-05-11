@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "header": { "type": "site-header", "settings": { "logo_text": "SIROCCO SKIN" } },
+    "journal": {
+      "type": "journal-preview",
+      "settings": {
+        "heading": "Journal",
+        "article_1_title": "How to Use Argan Oil",
+        "article_2_title": "Argan Oil for Hair Ends",
+        "article_3_title": "Argan Oil for Beard Care"
+      }
+    }
+  },
+  "order": ["header", "journal"]
+}

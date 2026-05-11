@@ -1,0 +1,49 @@
+<section class="four-rituals" id="rituals">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.section_heading }}</h2>
+      <p>{{ section.settings.section_subheading }}</p>
+    </div>
+    <div class="ritual-grid">
+      <article class="ritual-card">
+        {% render 'media-slot', image: section.settings.face_image, alt: 'Face ritual with argan oil', ratio: 'ritual', sizes: '(min-width: 900px) 25vw, 100vw', loading: 'lazy' %}
+        <h3>Face</h3>
+        <p>{{ section.settings.face_text }}</p>
+      </article>
+      <article class="ritual-card">
+        {% render 'media-slot', image: section.settings.hair_image, alt: 'Hair ritual with argan oil', ratio: 'ritual', sizes: '(min-width: 900px) 25vw, 100vw', loading: 'lazy' %}
+        <h3>Hair</h3>
+        <p>{{ section.settings.hair_text }}</p>
+      </article>
+      <article class="ritual-card">
+        {% render 'media-slot', image: section.settings.nails_image, alt: 'Nails and cuticles ritual with argan oil', ratio: 'ritual', sizes: '(min-width: 900px) 25vw, 100vw', loading: 'lazy' %}
+        <h3>Nails &amp; Cuticles</h3>
+        <p>{{ section.settings.nails_text }}</p>
+      </article>
+      <article class="ritual-card">
+        {% render 'media-slot', image: section.settings.beard_image, alt: 'Beard ritual with argan oil', ratio: 'ritual', sizes: '(min-width: 900px) 25vw, 100vw', loading: 'lazy' %}
+        <h3>Beard</h3>
+        <p>{{ section.settings.beard_text }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Four Rituals Section",
+  "settings": [
+    { "type": "image_picker", "id": "face_image", "label": "Face image" },
+    { "type": "image_picker", "id": "hair_image", "label": "Hair image" },
+    { "type": "image_picker", "id": "nails_image", "label": "Nails image" },
+    { "type": "image_picker", "id": "beard_image", "label": "Beard image" },
+    { "type": "text", "id": "section_heading", "label": "Section heading", "default": "Four Daily Rituals" },
+    { "type": "textarea", "id": "section_subheading", "label": "Section subheading", "default": "One pure Moroccan argan oil, edited for everyday care." },
+    { "type": "text", "id": "face_text", "label": "Face text", "default": "Apply 2-3 drops to clean skin." },
+    { "type": "text", "id": "hair_text", "label": "Hair text", "default": "Apply a few drops to hair ends for softness and natural shine." },
+    { "type": "text", "id": "nails_text", "label": "Nails text", "default": "Massage one drop into nails and cuticles before bed." },
+    { "type": "text", "id": "beard_text", "label": "Beard text", "default": "Apply 2-3 drops to beard and skin underneath." }
+  ],
+  "presets": [{ "name": "Four Rituals Section" }]
+}
+{% endschema %}

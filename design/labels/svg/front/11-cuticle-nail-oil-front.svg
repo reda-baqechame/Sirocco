@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1.5in" height="2in" viewBox="0 0 150 200">
+  <title>SIROCCO SKIN Cuticle + Nail Oil front label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#C9A84E"/>
+  <rect x="12.5" y="12.5" width="125" height="175" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="109" height="159" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="95" height="145" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="125" height="12" fill="#C9A84E"/>
+      <text x="75" y="42.5" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="1.7"><tspan x="75" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="75" y="60.5" font-family="Montserrat, Arial, sans-serif" font-size="4.8" font-weight="700" fill="#C9A84E" text-anchor="middle" letter-spacing="0.6"><tspan x="75" dy="0">NAIL CARE RITUAL</tspan></text>
+      <g transform="translate(55 60.5)" fill="none" stroke="#C9A84E" stroke-width="1.2">
+      <path d="M18 4 C31 4 38 14 36 29 C34 43 27 50 18 50 C9 50 2 43 0 29 C-2 14 5 4 18 4Z"/>
+      <path d="M7 31 C13 36 24 36 30 31"/>
+    </g>
+      <text x="75" y="105.25" font-family="Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="400" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">Cuticle +</tspan><tspan x="75" dy="9.66">Nail Oil</tspan></text>
+      <line x1="40" x2="110" y1="138.5" y2="138.5" stroke="#A37A28" stroke-width="0.8"/>
+      <text x="75" y="149" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#4B4037" text-anchor="middle" letter-spacing="0.5"><tspan x="75" dy="0">JOJOBA · ARGAN · CASTOR</tspan></text>
+      <text x="75" y="164.75" font-family="Montserrat, Arial, sans-serif" font-size="5.6" font-weight="400" fill="#6D6256" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">Softens cuticles and adds</tspan><tspan x="75" dy="7">natural-looking shine</tspan></text>
+      <text x="75" y="175.5" font-family="Montserrat, Arial, sans-serif" font-size="5.5" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="0"><tspan x="75" dy="0">10 ml / 0.34 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="125" height="175" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="100" height="150" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

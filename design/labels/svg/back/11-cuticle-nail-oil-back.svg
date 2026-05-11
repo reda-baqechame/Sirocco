@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1.5in" height="2in" viewBox="0 0 150 200">
+  <title>SIROCCO SKIN Cuticle + Nail Oil back label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#C9A84E"/>
+  <rect x="12.5" y="12.5" width="125" height="175" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="109" height="159" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="95" height="145" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="125" height="12" fill="#C9A84E"/>
+      <text x="75" y="29.5" font-family="Montserrat, Arial, sans-serif" font-size="7" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="1.3"><tspan x="75" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="30.5" y="38.5" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="700" fill="#C9A84E" text-anchor="start" letter-spacing="0.6"><tspan x="30.5" dy="0">DIRECTIONS</tspan></text>
+<text x="30.5" y="43.8728" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="30.5" dy="0">Roll or drop a small</tspan><tspan x="30.5" dy="4.672">amount around nails</tspan><tspan x="30.5" dy="4.672">and cuticles. Massage</tspan><tspan x="30.5" dy="4.672">in.</tspan></text>
+<text x="30.5" y="67.2328" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="700" fill="#C9A84E" text-anchor="start" letter-spacing="0.6"><tspan x="30.5" dy="0">INGREDIENTS</tspan></text>
+<text x="30.5" y="72.6056" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="30.5" dy="0">Simmondsia Chinensis</tspan><tspan x="30.5" dy="4.672">(Jojoba) Seed Oil,</tspan><tspan x="30.5" dy="4.672">Argania Spinosa Kernel</tspan><tspan x="30.5" dy="4.672">Oil, Ricinus Communis</tspan><tspan x="30.5" dy="4.672">(Castor) Seed Oil,</tspan><tspan x="30.5" dy="4.672">Tocopherol.</tspan></text>
+<text x="30.5" y="105.30959999999999" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="700" fill="#C9A84E" text-anchor="start" letter-spacing="0.6"><tspan x="30.5" dy="0">WARNINGS</tspan></text>
+<text x="30.5" y="110.68239999999999" font-family="Montserrat, Arial, sans-serif" font-size="3.65" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="30.5" dy="0">External use only.</tspan><tspan x="30.5" dy="4.672">Patch test before use.</tspan><tspan x="30.5" dy="4.672">Avoid contact with</tspan><tspan x="30.5" dy="4.672">eyes. Discontinue use</tspan><tspan x="30.5" dy="4.672">if irritation occurs.</tspan></text>
+      <text x="30.5" y="167.5" font-family="Montserrat, Arial, sans-serif" font-size="4.8" font-weight="700" fill="#17130F" text-anchor="start" letter-spacing="0"><tspan x="30.5" dy="0">Batch: SS-YYMMDD-CUTICLE-01</tspan></text>
+      <text x="30.5" y="176.5" font-family="Montserrat, Arial, sans-serif" font-size="4.8" font-weight="400" fill="#6D6256" text-anchor="start" letter-spacing="0"><tspan x="30.5" dy="0">10 ml / 0.34 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="125" height="175" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="100" height="150" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.5in" height="3.25in" viewBox="0 0 250 325">
+  <title>SIROCCO SKIN Moroccan Hair and Body Shine Oil back label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#B27B42"/>
+  <rect x="12.5" y="12.5" width="225" height="300" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="209" height="284" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="195" height="270" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="225" height="12" fill="#B27B42"/>
+      <text x="125" y="34.5" font-family="Montserrat, Arial, sans-serif" font-size="9" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="2"><tspan x="125" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="34.5" y="44.5" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B27B42" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">DIRECTIONS</tspan></text>
+<text x="34.5" y="53.9208" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Use a few drops on hair ends or massage</tspan><tspan x="34.5" dy="8.192">lightly onto body skin. Avoid scalp if</tspan><tspan x="34.5" dy="8.192">hair is fine.</tspan></text>
+<text x="34.5" y="86.6888" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B27B42" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">INGREDIENTS</tspan></text>
+<text x="34.5" y="96.1096" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Caprylic/Capric Triglyceride,</tspan><tspan x="34.5" dy="8.192">Simmondsia Chinensis (Jojoba) Seed Oil,</tspan><tspan x="34.5" dy="8.192">Argania Spinosa Kernel Oil, Tocopherol.</tspan></text>
+<text x="34.5" y="128.8776" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="700" fill="#B27B42" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">WARNINGS</tspan></text>
+<text x="34.5" y="138.29840000000002" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">External use only. Patch test before</tspan><tspan x="34.5" dy="8.192">use. Avoid contact with eyes.</tspan><tspan x="34.5" dy="8.192">Discontinue use if irritation occurs.</tspan><tspan x="34.5" dy="8.192">Keep out of reach of children. Use</tspan><tspan x="34.5" dy="8.192">sparingly on hair. Avoid eyes.</tspan></text>
+      <text x="34.5" y="284.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#17130F" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Batch: SS-YYMMDD-SHINE-01</tspan></text>
+      <text x="34.5" y="295.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="400" fill="#6D6256" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">50 ml / 1.7 fl oz</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="225" height="300" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="200" height="275" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

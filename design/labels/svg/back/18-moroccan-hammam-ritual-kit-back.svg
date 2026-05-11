@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3.75in" height="2.75in" viewBox="0 0 375 275">
+  <title>SIROCCO SKIN Moroccan Hammam Ritual Kit back label</title>
+  <desc>Print file includes 0.125 inch bleed and visible trim/safe guides. Remove guide group before final print if printer requests no guides.</desc>
+  <rect width="100%" height="100%" fill="#7E6A58"/>
+  <rect x="12.5" y="12.5" width="350" height="250" fill="#FFF8EC"/>
+  <rect x="20.5" y="20.5" width="334" height="234" fill="none" stroke="#A37A28" stroke-width="1"/>
+  <rect x="27.5" y="27.5" width="320" height="220" fill="none" stroke="#CDBB9C" stroke-width="0.6"/>
+  
+      <rect x="12.5" y="12.5" width="350" height="12" fill="#7E6A58"/>
+      <text x="187.5" y="34.5" font-family="Montserrat, Arial, sans-serif" font-size="9" font-weight="700" fill="#17130F" text-anchor="middle" letter-spacing="2"><tspan x="187.5" dy="0">SIROCCO SKIN</tspan></text>
+      <text x="34.5" y="44.5" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="700" fill="#7E6A58" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">DIRECTIONS</tspan></text>
+<text x="34.5" y="56.275999999999996" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Use each component according to its own label. Patch test</tspan><tspan x="34.5" dy="10.24">before use.</tspan></text>
+<text x="34.5" y="86.996" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="700" fill="#7E6A58" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">INGREDIENTS</tspan></text>
+<text x="34.5" y="98.77199999999999" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Includes SIROCCO oil minis. See individual labels or</tspan><tspan x="34.5" dy="10.24">insert card for full ingredients.</tspan></text>
+<text x="34.5" y="129.492" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="700" fill="#7E6A58" text-anchor="start" letter-spacing="0.6"><tspan x="34.5" dy="0">WARNINGS</tspan></text>
+<text x="34.5" y="141.268" font-family="Montserrat, Arial, sans-serif" font-size="8" font-weight="400" fill="#4B4037" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">External use only. Patch test before use. Avoid contact</tspan><tspan x="34.5" dy="10.24">with eyes. Discontinue use if irritation occurs. Keep out</tspan><tspan x="34.5" dy="10.24">of reach of children. Use components according to their</tspan><tspan x="34.5" dy="10.24">own labels.</tspan></text>
+      <text x="34.5" y="234.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="700" fill="#17130F" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Batch: SS-YYMMDD-HAMMAM-01</tspan></text>
+      <text x="34.5" y="245.5" font-family="Montserrat, Arial, sans-serif" font-size="6.2" font-weight="400" fill="#6D6256" text-anchor="start" letter-spacing="0"><tspan x="34.5" dy="0">Kit label</tspan></text>
+    
+  <g id="print-guides" opacity="0.55">
+    <rect x="12.5" y="12.5" width="350" height="250" fill="none" stroke="#E23B3B" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <rect x="25" y="25" width="325" height="225" fill="none" stroke="#2D6CDF" stroke-width="0.45" stroke-dasharray="3 3"/>
+  </g>
+</svg>

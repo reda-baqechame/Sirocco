@@ -1,0 +1,136 @@
+{
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "settings": {
+        "text": "Sourced from Morocco. Bottled with care in Canada."
+      }
+    },
+    "header": {
+      "type": "site-header",
+      "settings": {
+        "logo_text": "SIROCCO SKIN"
+      }
+    },
+    "hero": {
+      "type": "luxury-hero",
+      "settings": {
+        "hero_heading": "One pure oil. Four daily rituals.",
+        "hero_subheading": "Cold-pressed Moroccan argan oil for skin, hair, nails, and beard care.",
+        "primary_button_text": "Shop Pure Argan Oil",
+        "primary_button_link": "shopify://collections/all",
+        "secondary_button_text": "Discover the Ritual",
+        "secondary_button_link": "#rituals"
+      }
+    },
+    "trust": {
+      "type": "trust-strip",
+      "settings": {
+        "item_1": "100% Pure Argan Oil",
+        "item_2": "Cold-Pressed",
+        "item_3": "Sourced from Morocco",
+        "item_4": "Bottled in Canada"
+      }
+    },
+    "product_feature": {
+      "type": "product-feature",
+      "settings": {
+        "product_title": "Pure Argan Oil - 30 mL",
+        "product_description": "A cold-pressed, multipurpose beauty oil sourced from Morocco and bottled with care in Canada.",
+        "trust_badges": "100% pure argan oil\nCold-pressed\nMultipurpose daily care\nSourced from Morocco\nBottled in Canada",
+        "button_text": "Shop Now",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "gallery": {
+      "type": "product-gallery",
+      "settings": {
+        "heading": "The Oil, The Bottle, The Ritual",
+        "text": "Use this image rail for bottle front, bottle back, oil texture, palm application, and ritual box imagery."
+      }
+    },
+    "rituals": {
+      "type": "four-rituals",
+      "settings": {
+        "section_heading": "Four Daily Rituals",
+        "section_subheading": "One pure Moroccan argan oil, edited for everyday care.",
+        "face_text": "Apply 2-3 drops to clean skin.",
+        "hair_text": "Apply a few drops to hair ends for softness and natural shine.",
+        "nails_text": "Massage one drop into nails and cuticles before bed.",
+        "beard_text": "Apply 2-3 drops to beard and skin underneath."
+      }
+    },
+    "ritual_box": {
+      "type": "ritual-box",
+      "settings": {
+        "heading": "The Moroccan Argan Ritual Box",
+        "text": "A complete care experience with Pure Argan Oil, ritual guidance, provenance notes, and a quality card.",
+        "button_text": "Explore the Ritual Box",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "ingredients": {
+      "type": "ingredient-transparency",
+      "settings": {
+        "heading": "One ingredient. Multiple rituals.",
+        "ingredient": "Argania Spinosa Kernel Oil",
+        "text": "No fragrance story to decode. No filler ingredient list. Just a single botanical oil selected for daily face, hair, nail, and beard care."
+      }
+    },
+    "origin": {
+      "type": "origin-story",
+      "settings": {
+        "heading": "Sourced from Morocco. Bottled in Canada.",
+        "text": "SIROCCO SKIN honors a Moroccan beauty staple through refined daily rituals, careful bottling, and clear ingredient transparency."
+      }
+    },
+    "journal": {
+      "type": "journal-preview",
+      "settings": {
+        "heading": "Journal",
+        "article_1_title": "How to Use Argan Oil",
+        "article_2_title": "Argan Oil for Hair Ends",
+        "article_3_title": "Argan Oil for Beard Care"
+      }
+    },
+    "vote": {
+      "type": "vote-next-ritual",
+      "settings": {
+        "heading": "Vote for Our Next Ritual",
+        "option_1": "Jojoba Oil",
+        "option_2": "Rosehip Oil",
+        "option_3": "Prickly Pear Seed Oil",
+        "option_4": "Black Seed Oil"
+      }
+    },
+    "faq": {
+      "type": "faq-section",
+      "settings": {
+        "heading": "Questions before your first ritual"
+      }
+    },
+    "email": {
+      "type": "email-capture",
+      "settings": {
+        "heading": "Return to your ritual.",
+        "text": "Receive ritual notes, care guides, and early access to the next SIROCCO SKIN release."
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header",
+    "hero",
+    "trust",
+    "product_feature",
+    "gallery",
+    "rituals",
+    "ritual_box",
+    "ingredients",
+    "origin",
+    "journal",
+    "vote",
+    "faq",
+    "email"
+  ]
+}

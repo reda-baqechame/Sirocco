@@ -1,0 +1,26 @@
+<section class="trust-strip" aria-label="Product trust points">
+  <div class="page-width trust-strip__inner">
+    {% for i in (1..4) %}
+      {% liquid
+        assign key = 'item_' | append: i
+        assign item = section.settings[key]
+      %}
+      {% if item != blank %}
+        <span>{{ item }}</span>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Trust Strip",
+  "settings": [
+    { "type": "text", "id": "item_1", "label": "Item 1", "default": "100% Pure Argan Oil" },
+    { "type": "text", "id": "item_2", "label": "Item 2", "default": "Cold-Pressed" },
+    { "type": "text", "id": "item_3", "label": "Item 3", "default": "Sourced from Morocco" },
+    { "type": "text", "id": "item_4", "label": "Item 4", "default": "Bottled in Canada" }
+  ],
+  "presets": [{ "name": "Trust Strip" }]
+}
+{% endschema %}

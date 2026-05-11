@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="page-width site-header__inner">
+    <a class="site-header__logo" href="{{ routes.root_url }}" aria-label="{{ shop.name }}">
+      {{ section.settings.logo_text | default: 'SIROCCO SKIN' }}
+    </a>
+    <nav class="site-header__nav" aria-label="Primary navigation">
+      <a href="{{ routes.all_products_collection_url }}">Shop</a>
+      <a href="/pages/how-to-use">Rituals</a>
+      <a href="/pages/origin">Origin</a>
+      <a href="/pages/journal">Journal</a>
+      <a href="/pages/faq">FAQ</a>
+    </nav>
+    <a class="site-header__cart" href="{{ routes.cart_url }}" aria-label="Cart">Cart</a>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "logo_text",
+      "label": "Logo text",
+      "default": "SIROCCO SKIN"
+    }
+  ],
+  "presets": [{ "name": "Header" }]
+}
+{% endschema %}

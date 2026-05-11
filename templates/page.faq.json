@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "header": { "type": "site-header", "settings": { "logo_text": "SIROCCO SKIN" } },
+    "faq": { "type": "faq-section", "settings": { "heading": "FAQ" } },
+    "email": {
+      "type": "email-capture",
+      "settings": {
+        "heading": "Still choosing your ritual?",
+        "text": "Join the list for care notes and product updates."
+      }
+    }
+  },
+  "order": ["header", "faq", "email"]
+}
